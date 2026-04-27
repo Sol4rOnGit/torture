@@ -1,0 +1,14 @@
+name: Torture
+description: $description
+version: '${version}'
+
+main: me.hiresh.torture.Torture
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ Sol4r ]
+
+commands:
+  torture:
+    description: Start the punishment.
+    usage: /torture [username]
